@@ -1,0 +1,186 @@
+2025-11-30 17:42:25,060 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-11-30 17:42:25,063 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-11-30 17:42:25,064 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-11-30 17:42:25,064 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-11-30 17:42:25,076 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-11-30 17:42:25,076 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-30 17:42:36,539 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:42:36] "GET /?ide_webview_request_time=1764495756223 HTTP/1.1" 200 -
+2025-11-30 17:42:36,803 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:42:36] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-30 17:42:50,392 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-11-30 17:42:50,394 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-11-30 17:42:50,395 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-11-30 17:42:50,395 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-11-30 17:42:50,413 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-11-30 17:42:50,414 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-30 17:44:40,740 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:40] "GET /?ide_webview_request_time=1764495880429 HTTP/1.1" 200 -
+2025-11-30 17:44:41,004 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:41] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-11-30 17:44:50,350 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:50] "GET / HTTP/1.1" 200 -
+2025-11-30 17:44:54,409 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:54] "POST /api/check_username HTTP/1.1" 200 -
+2025-11-30 17:44:55,159 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:55] "POST /api/check_username HTTP/1.1" 200 -
+2025-11-30 17:44:56,376 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:56] "GET /chat?username=y73&server=http://localhost:5000 HTTP/1.1" 200 -
+2025-11-30 17:44:56,906 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:56] "GET /socket.io/?EIO=4&transport=polling&t=PhK9h57 HTTP/1.1" 200 -
+2025-11-30 17:44:56,912 - chat_server - INFO - øÕªß∂À¡¨Ω”£¨ª·ª∞ID: NnFBXSrbeRrTpH2-AAAB
+2025-11-30 17:44:56,914 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:56] "POST /socket.io/?EIO=4&transport=polling&t=PhK9h5E&sid=afiUho4iHya1_bhlAAAA HTTP/1.1" 200 -
+2025-11-30 17:44:57,216 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:57] "GET /socket.io/?EIO=4&transport=polling&t=PhK9h5F&sid=afiUho4iHya1_bhlAAAA HTTP/1.1" 200 -
+2025-11-30 17:44:57,526 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:57] "GET /socket.io/?EIO=4&transport=polling&t=PhK9hA3&sid=afiUho4iHya1_bhlAAAA HTTP/1.1" 200 -
+2025-11-30 17:44:57,527 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:44:57] "POST /socket.io/?EIO=4&transport=polling&t=PhK9hA4&sid=afiUho4iHya1_bhlAAAA HTTP/1.1" 200 -
+2025-11-30 17:44:57,541 - chat_server - INFO - ”√ªß y73 º”»Î¡À¡ƒÃÏ “
+2025-11-30 17:45:23,429 - chat_server - INFO - ”√ªß y73 “—œ¬œﬂ
+2025-11-30 17:45:23,441 - werkzeug - INFO - 127.0.0.1 - - [30/Nov/2025 17:45:23] "GET /socket.io/?EIO=4&transport=websocket&sid=afiUho4iHya1_bhlAAAA HTTP/1.1" 200 -
+2025-12-05 13:25:56,762 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-12-05 13:25:56,766 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-12-05 13:25:56,766 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-12-05 13:25:56,767 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-12-05 13:25:56,777 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-12-05 13:25:56,778 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-05 13:26:40,240 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:26:40] "GET /?ide_webview_request_time=1764912399918 HTTP/1.1" 200 -
+2025-12-05 13:26:40,482 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:26:40] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-12-05 13:28:14,830 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:28:14] "GET / HTTP/1.1" 200 -
+2025-12-05 13:28:14,871 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:28:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-05 13:28:17,679 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:28:17] "POST /api/check_username HTTP/1.1" 200 -
+2025-12-05 13:28:18,699 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:28:18] "GET /chat?username=3414&server=http://localhost:5000 HTTP/1.1" 200 -
+2025-12-05 13:28:19,074 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:28:19] "GET /socket.io/?EIO=4&transport=polling&t=Phi-uc0 HTTP/1.1" 200 -
+2025-12-05 13:28:19,079 - chat_server - INFO - øÕªß∂À¡¨Ω”£¨ª·ª∞ID: 3ty91mQxnZsI5VQ1AAAB
+2025-12-05 13:28:19,080 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:28:19] "POST /socket.io/?EIO=4&transport=polling&t=Phi-uc5&sid=hDcQyPNZ_tPUB_EAAAAA HTTP/1.1" 200 -
+2025-12-05 13:28:19,081 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:28:19] "GET /socket.io/?EIO=4&transport=polling&t=Phi-uc6&sid=hDcQyPNZ_tPUB_EAAAAA HTTP/1.1" 200 -
+2025-12-05 13:28:19,086 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:28:19] "GET /socket.io/?EIO=4&transport=polling&t=Phi-ucC&sid=hDcQyPNZ_tPUB_EAAAAA HTTP/1.1" 200 -
+2025-12-05 13:28:19,088 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:28:19] "POST /socket.io/?EIO=4&transport=polling&t=Phi-ucC.0&sid=hDcQyPNZ_tPUB_EAAAAA HTTP/1.1" 200 -
+2025-12-05 13:28:19,103 - chat_server - INFO - ”√ªß 3414 º”»Î¡À¡ƒÃÏ “
+2025-12-05 13:31:02,960 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-12-05 13:31:02,960 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-12-05 13:31:02,960 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-12-05 13:31:02,960 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-12-05 13:31:02,976 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-12-05 13:31:02,976 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-05 13:32:09,384 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:32:09] "GET /chat?username=3414&server=http://localhost:5000 HTTP/1.1" 200 -
+2025-12-05 13:32:09,394 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:32:09] "GET /socket.io/?EIO=4&transport=polling&t=Phi_mqm HTTP/1.1" 200 -
+2025-12-05 13:32:09,407 - chat_server - INFO - øÕªß∂À¡¨Ω”£¨ª·ª∞ID: OGzQdf7OyPbLbkZpAAAB
+2025-12-05 13:32:09,407 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:32:09] "POST /socket.io/?EIO=4&transport=polling&t=Phi_mqz&sid=SkcPCR0GY57oFeBMAAAA HTTP/1.1" 200 -
+2025-12-05 13:32:09,408 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:32:09] "GET /socket.io/?EIO=4&transport=polling&t=Phi_mq-&sid=SkcPCR0GY57oFeBMAAAA HTTP/1.1" 200 -
+2025-12-05 13:32:09,412 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:32:09] "POST /socket.io/?EIO=4&transport=polling&t=Phi_mr3.0&sid=SkcPCR0GY57oFeBMAAAA HTTP/1.1" 200 -
+2025-12-05 13:32:09,412 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:32:09] "GET /socket.io/?EIO=4&transport=polling&t=Phi_mr3&sid=SkcPCR0GY57oFeBMAAAA HTTP/1.1" 200 -
+2025-12-05 13:32:09,429 - chat_server - INFO - ”√ªß 3414 º”»Î¡À¡ƒÃÏ “
+2025-12-05 13:38:09,739 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-12-05 13:38:09,745 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-12-05 13:38:09,745 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-12-05 13:38:09,746 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-12-05 13:38:09,757 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-12-05 13:38:09,757 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-05 13:38:13,728 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:38:13] "GET /socket.io/?EIO=4&transport=polling&t=Phj19nU HTTP/1.1" 200 -
+2025-12-05 13:38:13,730 - chat_server - INFO - øÕªß∂À¡¨Ω”£¨ª·ª∞ID: PXUrV9Z7xBj2R6eqAAAB
+2025-12-05 13:38:13,730 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:38:13] "POST /socket.io/?EIO=4&transport=polling&t=Phj19nX&sid=NQfCGTZzisdDdI2ZAAAA HTTP/1.1" 200 -
+2025-12-05 13:38:13,732 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:38:13] "GET /socket.io/?EIO=4&transport=polling&t=Phj19nY&sid=NQfCGTZzisdDdI2ZAAAA HTTP/1.1" 200 -
+2025-12-05 13:38:13,742 - chat_server - INFO - ”√ªß 3414 º”»Î¡À¡ƒÃÏ “
+2025-12-05 13:38:40,296 - chat_server - ERROR - ”√ªß◊¢≤· ß∞‹: table users has no column named password
+2025-12-05 13:38:40,300 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:38:40] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:38:56,110 - chat_server - ERROR - ”√ªßµ«¬º ß∞‹: no such column: password
+2025-12-05 13:38:56,113 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:38:56] "POST /login HTTP/1.1" 200 -
+2025-12-05 13:42:45,462 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-12-05 13:42:45,468 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-12-05 13:42:45,469 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-12-05 13:42:45,469 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-12-05 13:42:45,491 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-12-05 13:42:45,491 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-05 13:43:11,899 - chat_server - INFO - ”√ªß 3414 “—œ¬œﬂ
+2025-12-05 13:43:11,904 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:11] "[32mGET /chat?username=3414&server=http://localhost:5000 HTTP/1.1[0m" 302 -
+2025-12-05 13:43:11,905 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:11] "GET /socket.io/?EIO=4&transport=websocket&sid=NQfCGTZzisdDdI2ZAAAA HTTP/1.1" 200 -
+2025-12-05 13:43:11,908 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:11] "GET / HTTP/1.1" 200 -
+2025-12-05 13:43:14,626 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:14] "GET /register HTTP/1.1" 200 -
+2025-12-05 13:43:16,730 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:16] "POST /api/check_username HTTP/1.1" 200 -
+2025-12-05 13:43:28,038 - chat_server - ERROR - ”√ªß◊¢≤· ß∞‹: table users has no column named password
+2025-12-05 13:43:28,043 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:28] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:43:31,552 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:31] "POST /api/check_username HTTP/1.1" 200 -
+2025-12-05 13:43:37,176 - chat_server - ERROR - ”√ªß◊¢≤· ß∞‹: table users has no column named password
+2025-12-05 13:43:37,177 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:37] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:43:40,230 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:40] "POST /api/check_username HTTP/1.1" 200 -
+2025-12-05 13:43:42,955 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:42] "POST /api/check_username HTTP/1.1" 200 -
+2025-12-05 13:43:48,177 - chat_server - ERROR - ”√ªß◊¢≤· ß∞‹: table users has no column named password
+2025-12-05 13:43:48,177 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:48] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:43:49,987 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:49] "GET / HTTP/1.1" 200 -
+2025-12-05 13:43:52,874 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:52] "POST /api/check_username HTTP/1.1" 200 -
+2025-12-05 13:43:55,106 - chat_server - ERROR - ”√ªßµ«¬º ß∞‹: no such column: password
+2025-12-05 13:43:55,107 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:55] "POST /login HTTP/1.1" 200 -
+2025-12-05 13:43:57,213 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:57] "POST /api/check_username HTTP/1.1" 200 -
+2025-12-05 13:43:59,581 - chat_server - ERROR - ”√ªßµ«¬º ß∞‹: no such column: password
+2025-12-05 13:43:59,582 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:43:59] "POST /login HTTP/1.1" 200 -
+2025-12-05 13:44:00,852 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:44:00] "GET /register HTTP/1.1" 200 -
+2025-12-05 13:44:03,796 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:44:03] "POST /api/check_username HTTP/1.1" 200 -
+2025-12-05 13:44:09,698 - chat_server - ERROR - ”√ªß◊¢≤· ß∞‹: table users has no column named password
+2025-12-05 13:44:09,703 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:44:09] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:44:12,253 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:44:12] "GET / HTTP/1.1" 200 -
+2025-12-05 13:44:14,261 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:44:14] "POST /api/check_username HTTP/1.1" 200 -
+2025-12-05 13:44:16,589 - chat_server - ERROR - ”√ªßµ«¬º ß∞‹: no such column: password
+2025-12-05 13:44:16,590 - werkzeug - INFO - 10.23.230.127 - - [05/Dec/2025 13:44:16] "POST /login HTTP/1.1" 200 -
+2025-12-05 13:45:49,542 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-12-05 13:45:49,544 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-12-05 13:45:49,544 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-12-05 13:45:49,551 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-12-05 13:45:49,562 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-12-05 13:45:49,562 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-05 13:46:14,118 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-12-05 13:46:14,120 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-12-05 13:46:14,120 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-12-05 13:46:14,120 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-12-05 13:46:14,133 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-12-05 13:46:14,133 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-05 13:47:00,873 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:47:00] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:47:02,919 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:47:02] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:48:06,442 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-12-05 13:48:06,446 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-12-05 13:48:06,447 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-12-05 13:48:06,447 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-12-05 13:48:06,461 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-12-05 13:48:06,461 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-05 13:48:19,487 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:48:19] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:48:21,559 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:48:21] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:49:53,940 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-12-05 13:49:53,950 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-12-05 13:49:53,950 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-12-05 13:49:53,950 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-12-05 13:49:53,964 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-12-05 13:49:53,964 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-05 13:50:12,861 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:50:12] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:50:14,880 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:50:14] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:51:02,559 - chat_server - WARNING - Œ¥Ã·π©OpenAI API√‹‘ø£¨AIπ¶ƒ‹Ω´ ‹œﬁ
+2025-12-05 13:51:02,559 - chat_server - INFO -  ˝æ›ø‚≥ı ºªØÕÍ≥…
+2025-12-05 13:51:02,559 - chat_server - INFO - ∑˛ŒÒ∆˜∆Ù∂Ø‘⁄: http://10.23.230.127:5000
+2025-12-05 13:51:02,564 - chat_server - INFO - “≤ø…∑√Œ : http://localhost:5000
+2025-12-05 13:51:02,575 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.23.230.127:5000
+2025-12-05 13:51:02,576 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-05 13:51:12,458 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:51:12] "POST /register HTTP/1.1" 200 -
+2025-12-05 13:51:14,495 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 13:51:14] "POST /register HTTP/1.1" 200 -
+2025-12-05 14:00:36,211 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 14:00:36] "POST /register HTTP/1.1" 200 -
+2025-12-05 14:00:38,237 - werkzeug - INFO - 127.0.0.1 - - [05/Dec/2025 14:00:38] "POST /register HTTP/1.1" 200 -
